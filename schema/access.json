@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "redfish",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.redfish.access.serverUrl.label",
+        "required": true,
+        "inputType": "url",
+        "validateWhen": [
+          {
+            "field": "serverUrl",
+            "op": "ne",
+            "values": [
+              ""
+            ],
+            "validator": "url"
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.redfish.access.username.label",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.redfish.access.password.label",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.redfish.access.allowInsecureConnections.label",
+        "default": false
+      },
+      {
+        "name": "basicAuth",
+        "valueType": "switch",
+        "labelKey": "plugin.redfish.access.basicAuth.label",
+        "default": false
+      }
+    ]
+  }
+}

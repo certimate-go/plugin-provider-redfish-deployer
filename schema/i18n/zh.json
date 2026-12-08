@@ -1,0 +1,12 @@
+{
+  "plugin.redfish.name": "Redfish BMC",
+  "plugin.redfish.description": "通过 Redfish 证书服务替换管理界面的 HTTPS 证书。",
+  "plugin.redfish.access.serverUrl.label": "服务地址",
+  "plugin.redfish.access.username.label": "用户名",
+  "plugin.redfish.access.password.label": "密码",
+  "plugin.redfish.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.redfish.access.basicAuth.label": "使用 HTTP Basic 认证",
+  "plugin.redfish.deploy.managerUri.label": "管理控制器资源 URI",
+  "plugin.redfish.deploy.certificateUri.label": "证书资源 URI",
+  "plugin.redfish.deploy.reboot.label": "部署后重启"
+}
