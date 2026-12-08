@@ -1,0 +1,66 @@
+{
+  "provider_type": "redfish",
+  "repository": "certimate-go/plugin-provider-redfish-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "38fe2f3f79b366992f1ab100ac18c0678ca09f79",
+  "build_run_id": "48040031437",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5898271,
+      "sha256": "9ec1efd3ee9242f9dd6cedf0a925bbae6dced489d65bad229cf88146cd720eda"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5558437,
+      "sha256": "405d52e97676cb13be7610837b11fe2aa2aaab324309e2110cdbe5df0e937d65"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5878286,
+      "sha256": "bb23736f85951fee9df431201d51a35b73ec5d436700b388a4e2ef9084f1ae67"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5545931,
+      "sha256": "251577353c2aa949bfda44cfaa412dfdd73e5ebf42cf28a55ea1c49fa5a7851a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5307740,
+      "sha256": "830414106bfaf58c74655887769827a58c31195f6072c3aab7cf788387e3b84f"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5672394,
+      "sha256": "746209d44202cf722d582a411e13a758eaf6e216e72fdba888090bbe6b69ac9f"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6004458,
+      "sha256": "995d68d0f3aebaed5105855b97bbbee4df14cd7bf58243372f4933e20e687d66"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5411532,
+      "sha256": "543b2f69749b5c23eee7b04d34e83abde5bbe57e4bd7ef6a3ba7b52faab00aa6"
+    }
+  ]
+}
