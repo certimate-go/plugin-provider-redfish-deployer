@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "redfish",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "managerUri",
+        "valueType": "text",
+        "labelKey": "plugin.redfish.deploy.managerUri.label"
+      },
+      {
+        "name": "certificateUri",
+        "valueType": "text",
+        "labelKey": "plugin.redfish.deploy.certificateUri.label"
+      },
+      {
+        "name": "reboot",
+        "valueType": "switch",
+        "labelKey": "plugin.redfish.deploy.reboot.label",
+        "default": false
+      }
+    ]
+  }
+}

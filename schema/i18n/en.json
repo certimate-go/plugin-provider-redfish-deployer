@@ -1,0 +1,12 @@
+{
+  "plugin.redfish.name": "Redfish BMC",
+  "plugin.redfish.description": "Replace the management HTTPS certificate via the Redfish Certificate Service.",
+  "plugin.redfish.access.serverUrl.label": "Server URL",
+  "plugin.redfish.access.username.label": "Username",
+  "plugin.redfish.access.password.label": "Password",
+  "plugin.redfish.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.redfish.access.basicAuth.label": "Use HTTP Basic authentication",
+  "plugin.redfish.deploy.managerUri.label": "Manager resource URI",
+  "plugin.redfish.deploy.certificateUri.label": "Certificate resource URI",
+  "plugin.redfish.deploy.reboot.label": "Reboot after deployment"
+}

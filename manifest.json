@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "redfish",
+  "binary": "redfish.exe",
+  "capability": "deploy",
+  "category": "other",
+  "description": "Replace the management HTTPS certificate via the Redfish Certificate Service.",
+  "display_name_key": "plugin.redfish.name",
+  "icon": "logo.png",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "redfish",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}
